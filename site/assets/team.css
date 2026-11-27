@@ -9,3 +9,10 @@
 @font-face{font-family:TeamScript;src:url('team-script.otf') format('opentype');font-style:normal;font-weight:400;font-display:swap}#team .team-decoration{opacity:.8}#team .team-role i{font-family:TeamScript,cursive;font-style:normal;font-weight:400;font-size:27px;line-height:1;transform:rotate(-9deg);transform-origin:center;display:inline-block;color:#a56570}@media(max-width:640px){#team .team-decoration{opacity:.8}#team .team-role i{font-size:20px}}
 
 #team .team-intro{font-weight:700;color:#493a35}
+
+/* Match the existing site section headings. */
+#team .team-heading{text-align:left;padding:0;margin:0 0 28px}
+#team .team-eyebrow{margin:0 0 12px;color:#a65d66;font-size:16px;line-height:1.75;letter-spacing:.14em;font-weight:700}
+#team h2{display:block;margin:0 0 20px;background:none;color:#493a35;font-family:"Zen Maru Gothic",sans-serif;font-size:24px;font-weight:700;letter-spacing:-.035em;line-height:1.5}
+#team .team-heading>p:last-child{margin:0;color:#604e49;font-size:16px;line-height:2;font-weight:400}
+@media(max-width:640px){#team .team-heading{padding-inline:8px}}
